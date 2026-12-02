@@ -1,3 +1,5 @@
+console.log("JS is working!")
+
 const personForm = document.getElementById("personForm")
 const personInput = document.getElementById("personInput")
 const peopleList = document.getElementById("peopleList")
