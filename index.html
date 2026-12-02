@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+     <meta charset="UTF-8">
+     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+     <title>Expense Splitter 1.0</title>
+     <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+     <header class="top">
+          <h1>Expense Splitter 0.1 (Alpha)</h1>
+          <p>Split expenses between people.</p>
+     </header>
+
+     <main class="card">
+
+          <form id="personForm" class="rowForm">
+               <input id="personInput" type="text" placeholder="Add Person Name"/>
+               <button>Add Person</button>
+          </form>
+
+          <form id="expenseForm" class="rowForm">
+               <input id="descriptionInput" type="text" placeholder="Expense Description"/>
+               <input id="amountInput" type="number" placeholder="Amount" />
+               <select id="paidBySelect">
+               </select>
+               <button>Add Expense</button>
+          </form>
+          
+          <section>
+               <h3>People</h3>
+               <ul id="peopleList" class="list">
+               </ul>
+          </section>
+
+          <section>
+               <h3>Expenses</h3>
+               <ul id="expenseList" class="list">
+               </ul>
+          </section>
+
+          <section>
+               <h3>Total</h3>
+               <ul class="list">
+                    <li>Total Spent: <strong id="totalSpent">$0.00</strong></li>
+                    <li>Split Per Person: <strong id="splitAmount">$0.00</strong></li>
+               </ul>
+          </section>
+
+          <section class="summary">
+               <h3>Summary</h3>
+               <ul id="summaryList" class="list">
+               </ul>
+          </section>
+     </main>
+     <script src="app.js"/>
+</body>
+</html>
