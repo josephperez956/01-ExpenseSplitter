@@ -71,7 +71,7 @@ const renderSummary = () => {
           const balance = paid - share
 
           const li = document.createElement("li")
-          li.textContent = balance >= 0 ? `${person} gets $${balance.toFixed(2)}` : `${person} owes $${Math.abs(balance.toFixed(2))}`
+          li.textContent = balance >= 0 ? `${person} gets $${balance.toFixed(2)}` : `${person} owes $${Math.abs(balance).toFixed(2)}`
 
           summaryList.appendChild(li)
      })
